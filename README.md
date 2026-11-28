@@ -1,5 +1,7 @@
 # CSV Columns
 
+**[Попробовать демо](https://mainstarkov.github.io/portfolio/play/?project=go-csv-columns)**
+
 Выбирает нужные столбцы из CSV и ставит их в указанном порядке. Подходит, когда из выгрузки нужно оставить только пару полей.
 
 [Открыть демо](https://mainstarkov.github.io/go-csv-columns/)
